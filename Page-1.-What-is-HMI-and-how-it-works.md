@@ -2,6 +2,9 @@
 <img width="750" height="400" alt="image" src="https://github.com/user-attachments/assets/278a122b-68f7-4d4e-adee-f1f16e55d6c5" />
 
 
+***
+
+
 
 
 As a student learning about industrial automation, I have found that HMI (Human Machine Interface) is essentially the graphical window that allows an operator to interact with a machine, system, or device (Industrial Automation, n.d.). It simplifies complex industrial processes by providing real-time control and monitoring through tools like touch screens, buttons, and switches (Industrial Automation, n.d.).
