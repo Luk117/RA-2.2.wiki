@@ -2,4 +2,4 @@
 
 ## Understanding the Problem First
 
-<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/b406f35e-4363-4cc3-b31a-b178875b2a6b" />
+<img width="550" height="500" alt="image" src="https://github.com/user-attachments/assets/b406f35e-4363-4cc3-b31a-b178875b2a6b" />
