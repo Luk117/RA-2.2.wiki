@@ -5,3 +5,7 @@ objectives:
 * Research and understand what an HMI is and how it works.
 * Use CODESYS to create a simulation of the monitoring process.
 * Try to make a functional prototype
+
+- Page 1. What is HMI and how it works
+- Page 2. Logic behind the scenario
+- Page 3. Design Simulation and HMI
