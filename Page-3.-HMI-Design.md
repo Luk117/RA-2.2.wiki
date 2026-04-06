@@ -20,3 +20,6 @@ Colors → Normal state → Fill color was set to dark gray (light off)
 Colors → Alarm state → Fill color was set to the corresponding color:
 
 <img width="724" height="240" alt="image" src="https://github.com/user-attachments/assets/6726ef2d-9bde-493d-bef1-36bd6b7e04a4" />
+
+<img width="1176" height="682" alt="image" src="https://github.com/user-attachments/assets/8aac69fd-80a3-4552-bb73-0f0e4604756c" />
+
