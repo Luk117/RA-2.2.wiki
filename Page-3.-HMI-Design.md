@@ -21,10 +21,13 @@ Colors → Alarm state → Fill color was set to the corresponding color:
 
 <img width="724" height="240" alt="image" src="https://github.com/user-attachments/assets/6726ef2d-9bde-493d-bef1-36bd6b7e04a4" />
 
-<img width="1500" height="682" alt="image" src="https://github.com/user-attachments/assets/8aac69fd-80a3-4552-bb73-0f0e4604756c" />
+<img width="1800" height="682" alt="image" src="https://github.com/user-attachments/assets/8aac69fd-80a3-4552-bb73-0f0e4604756c" />
 
 
-Input buttons (B1, B2, B3)
+### Input buttons (B1, B2, B3)
+
+<img width="359" height="204" alt="image" src="https://github.com/user-attachments/assets/63224d67-1809-497f-8093-bce70d7d99d0" />
+
 This part required some troubleshooting. The first approach was using Push Switch and Dip Switch elements from the toolbox. However, these elements only have an OnValueChanged event in their Input Configuration, which means they react when a value changes but do not actually write to the variable themselves. Because of this, clicking them had no effect on B1, B2, or B3.
 The solution was to use plain Rectangle shapes as buttons instead. Rectangles have an OnMouseClick event available in their Input Configuration, which allows directly toggling a variable every time the shape is clicked. For each rectangle:
 
@@ -35,4 +38,25 @@ Type the variable name (PLC_PRG.B1, PLC_PRG.B2, or PLC_PRG.B3)
 Click OK
 
 The original Dip Switch elements were kept on screen as visual indicators to show the current state of each sensor, but the actual interaction is handled by the black rectangles below them.
+
+Simulation and Testing
+
+To run the simulation, Online → Simulation was enabled first from the menu. Then Online → Login (Alt+F8) was used to connect, followed by Debug → Start (F5) to run the program.
+The following combinations were tested to validate the logic:
+
+<img width="776" height="375" alt="image" src="https://github.com/user-attachments/assets/0a83eb87-4b7c-4bc3-9f2b-95c28fec54a9" />
+
+
+Example:
+
+<img width="897" height="479" alt="image" src="https://github.com/user-attachments/assets/b0b35b8e-5ee1-4d2e-b78b-9523a1f02ed1" />
+
+<img width="837" height="495" alt="image" src="https://github.com/user-attachments/assets/f4d86df0-bcfd-4cc6-bd15-de812d25365f" />
+
+<img width="863" height="517" alt="image" src="https://github.com/user-attachments/assets/6dbecc76-69ae-4407-88eb-d3f87ae7fc3e" />
+
+<img width="945" height="529" alt="image" src="https://github.com/user-attachments/assets/f878f8fd-1a17-47d9-89c1-aed81131bee1" />
+
+
+
 
