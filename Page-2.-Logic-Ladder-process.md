@@ -17,6 +17,8 @@ The key insight is that sensors work like a <strong>liquid column</strong>: if B
 
 <img width="1207" height="230" alt="image" src="https://github.com/user-attachments/assets/bba51a4c-0ca6-48d9-8e48-3b07f431da99" />
 
+All variables were declared inside the PLC_PRG program using a simple VAR block. It is important to use plain VAR instead of VAR_INPUT or VAR_OUTPUT, because apparently (at least in my case) using VAR_INPUT prevents the HMI and the watch window from writing values to the variables during simulation, which blocks testing.
+
 
 ## Ladder Logic Implementation
 
