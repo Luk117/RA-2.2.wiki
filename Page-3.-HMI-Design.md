@@ -21,5 +21,18 @@ Colors → Alarm state → Fill color was set to the corresponding color:
 
 <img width="724" height="240" alt="image" src="https://github.com/user-attachments/assets/6726ef2d-9bde-493d-bef1-36bd6b7e04a4" />
 
-<img width="1176" height="682" alt="image" src="https://github.com/user-attachments/assets/8aac69fd-80a3-4552-bb73-0f0e4604756c" />
+<img width="1500" height="682" alt="image" src="https://github.com/user-attachments/assets/8aac69fd-80a3-4552-bb73-0f0e4604756c" />
+
+
+Input buttons (B1, B2, B3)
+This part required some troubleshooting. The first approach was using Push Switch and Dip Switch elements from the toolbox. However, these elements only have an OnValueChanged event in their Input Configuration, which means they react when a value changes but do not actually write to the variable themselves. Because of this, clicking them had no effect on B1, B2, or B3.
+The solution was to use plain Rectangle shapes as buttons instead. Rectangles have an OnMouseClick event available in their Input Configuration, which allows directly toggling a variable every time the shape is clicked. For each rectangle:
+
+Right-click → Properties → Input configuration → OnMouseClick → Configure
+Select Toggle Variable
+Press ">" to move it to the active actions list
+Type the variable name (PLC_PRG.B1, PLC_PRG.B2, or PLC_PRG.B3)
+Click OK
+
+The original Dip Switch elements were kept on screen as visual indicators to show the current state of each sensor, but the actual interaction is handled by the black rectangles below them.
 
