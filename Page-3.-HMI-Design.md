@@ -1,5 +1,7 @@
 ## HMI Design in CODESYS Visualization
 
+<img width="822" height="489" alt="image" src="https://github.com/user-attachments/assets/14994993-7627-4edf-b31e-e910072eca5a" />
+
 After completing the ladder logic, a Visualization was added to the project by right-clicking on Application → Add Object → Visualization
 
 ### Tank shape
