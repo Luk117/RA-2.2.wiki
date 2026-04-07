@@ -11,3 +11,5 @@ In this assignment, we are going to dive into the world of industrial automation
 - Page 1. What is HMI and how it works
 - Page 2. Logic behind the scenario
 - Page 3. Design Simulation and HMI
+- Page 4. OpenPLC and Hardware simulation
+- Page 5. Video
