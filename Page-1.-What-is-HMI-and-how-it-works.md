@@ -36,6 +36,9 @@ This simulation setup is perfect for troubleshooting and verifying that your int
 
 ## References (APA Style)
 Bourke, K. (2025, August 5). Visualization Options for CODESYS. RealPars. https://realpars.com/codesys-visualization/
+
 CODESYS GmbH. (n.d.). Configuring User Inputs for Visualization Elements. CODESYS Online Help.
+
 Industrial Automation. (n.d.). How to Create a Visualization in Codesys | Switch, Button & Lamp | Tutorial #24 [Video]. YouTube. 
+
 Nagda, V. (2024, May 7). CODESYS HMI Interface. Inst Tools. https://instrumentationtools.com/codesys-hmi-interface/
