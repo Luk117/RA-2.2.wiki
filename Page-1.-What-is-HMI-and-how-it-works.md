@@ -34,7 +34,7 @@ Enable Simulation mode, "Login," and then "Start" the project to see the HMI res
 This simulation setup is perfect for troubleshooting and verifying that your interface correctly displays system states like alarms or process values (Industrial Automation, n.d.; CODESYS GmbH, n.d.).
 
 
-References (APA Style)
+## References (APA Style)
 Bourke, K. (2025, August 5). Visualization Options for CODESYS. RealPars. https://realpars.com/codesys-visualization/
 CODESYS GmbH. (n.d.). Configuring User Inputs for Visualization Elements. CODESYS Online Help.
 Industrial Automation. (n.d.). How to Create a Visualization in Codesys | Switch, Button & Lamp | Tutorial #24 [Video]. YouTube. 
